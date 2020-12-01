@@ -35,7 +35,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 ### UML: Use Case Diagram
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
-### UML: Class Diagram ![Class Diagram](https://drive.google.com/file/d/1DyOAMlHrJZhheyidU3VoeBpTGElGGOfe/view?usp=sharing)
+### UML: Class Diagram file:///C:/Users/Marta/Desktop/Diagram.png
      
 ## Testing
 
