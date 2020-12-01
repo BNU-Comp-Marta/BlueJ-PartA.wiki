@@ -106,6 +106,97 @@ New Product added 103: Razer Blade 15 stock level: 0
     Sell:       Sells the product
     Quit:       Quit the program
 
+> add
+
+Adding a new product
+Enter the product name
+> Asus Rog Strix G15
+Enter a product ID
+> 104
+
+New Product added 104: Asus Rog Strix G15 stock level: 0
+
+******************************
+ Stock Management Application 
+    App05: Marta Cyrn
+******************************
+
+    Add:        Add a new product
+    Remove:     Remove an old product
+    Search:     Finds a product
+    Restock:    Restocks products
+    PrintAll:   Print all products
+    Sell:       Sells the product
+    Quit:       Quit the program
+
+> add
+
+Adding a new product
+Enter the product name
+> Samsung Galaxy S7 Edge
+Enter a product ID
+> 102
+
+New Product added 102: Samsung Galaxy S7 Edge stock level: 0
+
+******************************
+ Stock Management Application 
+    App05: Marta Cyrn
+******************************
+
+    Add:        Add a new product
+    Remove:     Remove an old product
+    Search:     Finds a product
+    Restock:    Restocks products
+    PrintAll:   Print all products
+    Sell:       Sells the product
+    Quit:       Quit the program
+
+> add
+
+Adding a new product
+Enter the product name
+> Wacom Cintiq Pro 24
+Enter a product ID
+> 107
+
+New Product added 107: Wacom Cintiq Pro 24 stock level: 0
+
+******************************
+ Stock Management Application 
+    App05: Marta Cyrn
+******************************
+
+    Add:        Add a new product
+    Remove:     Remove an old product
+    Search:     Finds a product
+    Restock:    Restocks products
+    PrintAll:   Print all products
+    Sell:       Sells the product
+    Quit:       Quit the program
+
+> add
+
+Adding a new product
+Enter the product name
+> Lg G7 ThinQ
+Enter a product ID
+> 110
+
+New Product added 110: Lg G7 ThinQ stock level: 0
+
+******************************
+ Stock Management Application 
+    App05: Marta Cyrn
+******************************
+
+    Add:        Add a new product
+    Remove:     Remove an old product
+    Search:     Finds a product
+    Restock:    Restocks products
+    PrintAll:   Print all products
+    Sell:       Sells the product
+    Quit:       Quit the program
 > remove
 A product has been removed
 ******************************
@@ -121,4 +212,68 @@ A product has been removed
     Sell:       Sells the product
     Quit:       Quit the program
 
+> restock
+Delivered 10 Xp Pen Artist 12 Pro
+Delivered 10 Samsung Galaxy S7 Edge
+Delivered 10 Razer Blade 15
+Delivered 10 Asus Rog Strix G15
+Delivered 10 Xiaomi Redmi 9A
+Delivered 10 Wacom Cintiq Pro 16
+Delivered 10 Wacom Cintiq Pro 24
+Delivered 10 Wacom Cintiq Pro 32
+Delivered 10 Wacom Intuos Pro
+Delivered 10 Lg G7 ThinQ
+Delivered 10 Razer Blade 15
+Delivered 10 Asus Rog Strix G15
+Delivered 10 Samsung Galaxy S7 Edge
+Delivered 10 Wacom Cintiq Pro 24
+Delivered 10 Lg G7 ThinQ
+******************************
+ Stock Management Application 
+    App05: Marta Cyrn
+******************************
+
+    Add:        Add a new product
+    Remove:     Remove an old product
+    Search:     Finds a product
+    Restock:    Restocks products
+    PrintAll:   Print all products
+    Sell:       Sells the product
+    Quit:       Quit the program
+
+> search
+
+Searching Product
+Enter the product name
+> Samsung Galaxy S7 Edge
+******************************
+ Stock Management Application 
+    App05: Marta Cyrn
+******************************
+
+    Add:        Add a new product
+    Remove:     Remove an old product
+    Search:     Finds a product
+    Restock:    Restocks products
+    PrintAll:   Print all products
+    Sell:       Sells the product
+    Quit:       Quit the program
+
+> sell
+******************************
+ Stock Management Application 
+    App05: Marta Cyrn
+******************************
+
+    Add:        Add a new product
+    Remove:     Remove an old product
+    Search:     Finds a product
+    Restock:    Restocks products
+    PrintAll:   Print all products
+    Sell:       Sells the product
+    Quit:       Quit the program
+
 > quit
+
+[Testing1](https://github.com/BNU-Comp-Marta/BlueJ-PartA/blob/master/app05-stock/Testing.txt)
+[Testing2](https://github.com/BNU-Comp-Marta/BlueJ-PartA/blob/master/app05-stock/Testing2.txt)
